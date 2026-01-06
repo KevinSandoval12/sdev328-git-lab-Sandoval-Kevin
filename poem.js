@@ -43,6 +43,11 @@ const poem = `
     Who brave the night and make it work.
     We'll meet again at dawn's first ray,
     With coffee brewed and bugs to slay.
+
+    Developing Software is good, but at times a mess,
+    Because bugs exist when in my code when I try to test.
+    I can't find the error, I am turning into a pyscho,
+    It turns out all along, that I made a typo.
 `;
 
 console.log(poem);
